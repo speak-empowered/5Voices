@@ -15,3 +15,16 @@ if (new URLSearchParams(window.location.search).get('success') === 'true') {
     success.hidden = false;
   }
 }
+
+// Animate statistics once when visible; static rings remain available without JS.
+const stats = document.querySelector('.stats');
+if (stats && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  stats.classList.add('stat-animate');
+  const observer = new IntersectionObserver(entries => {
+    if (entries.some(entry => entry.isIntersecting)) {
+      stats.classList.add('stat-visible');
+      observer.disconnect();
+    }
+  }, { threshold: 0.15 });
+  observer.observe(stats);
+}
