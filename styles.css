@@ -87,3 +87,11 @@ footer{padding:35px 0;border-top:1px solid var(--line);background:#fff}.footer-w
 .footer-scripture svg{width:17px;height:23px;color:#a67c16;flex:none}
 
 @media(max-width:520px){.footer-scripture{width:min(100% - 28px,1120px)}}
+
+/* Founder thought leadership credentials */
+.founder-credentials{margin:24px 0 16px;padding:20px 22px;border-left:3px solid var(--blue);background:#fff;border-radius:0 14px 14px 0;box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.founder-credentials .eyebrow{color:var(--blue);margin:0 0 8px}
+.founder-credentials p:not(.eyebrow){font-size:14px;line-height:1.6;margin:0 0 14px}
+.founder-profile-links{display:flex;flex-wrap:wrap;gap:10px}
+.founder-profile-links a{display:inline-block;border:1px solid #c5d7e4;border-radius:8px;padding:9px 13px;color:#245a81;font-size:13px;font-weight:800;text-decoration:none}
+.founder-profile-links a:hover{background:#2b6b99;color:#fff;border-color:#2b6b99}
