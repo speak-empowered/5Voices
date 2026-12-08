@@ -67,3 +67,17 @@ footer{padding:35px 0;border-top:1px solid var(--line);background:#fff}.footer-w
 .founder-link{color:var(--blue);font-weight:800}
 .founder-photo-wrap:after{background:var(--blue);opacity:.12}
 .download-link:hover{color:var(--blue)}
+
+/* Dedicated free assessment feature */
+.assessment-feature{background:#2b6b99;color:#fff;padding:64px 0;border-top:4px solid var(--gold);border-bottom:4px solid var(--gold)}
+.assessment-feature-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:48px;align-items:center}
+.assessment-feature .eyebrow{color:#fff;letter-spacing:.15em}
+.assessment-feature h2{font-size:clamp(34px,4.5vw,56px);line-height:1.06;letter-spacing:-.035em;margin:12px 0 18px;color:#fff}
+.assessment-feature p:not(.eyebrow){font-size:18px;line-height:1.6;color:#fff;margin:0;max-width:650px}
+.assessment-feature-action{border:1px solid rgba(255,255,255,.4);border-radius:20px;padding:28px;text-align:center;background:rgba(0,0,0,.14)}
+.assessment-free{display:block;color:#ffe09a;font-size:48px;font-weight:900;line-height:1;letter-spacing:.06em;margin-bottom:8px}
+.assessment-feature-action p:not(.eyebrow){font-weight:700;margin:0 auto 20px}
+.assessment-feature .assessment-button{background:#fff;color:#214f73;border:2px solid #fff;display:inline-flex;justify-content:center;white-space:normal;text-align:center;width:100%}
+.assessment-feature .assessment-button:hover{background:#ffe09a;border-color:#ffe09a;color:#173d59}
+.assessment-feature .assessment-button:focus-visible{outline:3px solid #ffe09a;outline-offset:5px}
+@media(max-width:760px){.assessment-feature{padding:44px 0}.assessment-feature-grid{grid-template-columns:1fr;gap:26px}.assessment-feature-action{padding:22px}}
