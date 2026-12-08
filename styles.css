@@ -93,5 +93,5 @@ footer{padding:35px 0;border-top:1px solid var(--line);background:#fff}.footer-w
 .founder-credentials .eyebrow{color:var(--blue);margin:0 0 8px}
 .founder-credentials p:not(.eyebrow){font-size:14px;line-height:1.6;margin:0 0 14px}
 .founder-profile-links{display:flex;flex-wrap:wrap;gap:10px}
-.founder-profile-links a{display:inline-block;border:1px solid #c5d7e4;border-radius:8px;padding:9px 13px;color:#245a81;font-size:13px;font-weight:800;text-decoration:none}
-.founder-profile-links a:hover{background:#2b6b99;color:#fff;border-color:#2b6b99}
+.founder-profile-links a{display:inline-block;border:1px solid #b58b24;border-radius:8px;padding:9px 13px;background:linear-gradient(135deg,#f5dfa0,#d5ad49);color:#342608;font-size:13px;font-weight:800;text-decoration:none}
+.founder-profile-links a:hover{background:#b58b24;color:#201704;border-color:#94701b}
