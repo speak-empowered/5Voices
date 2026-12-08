@@ -83,5 +83,7 @@ footer{padding:35px 0;border-top:1px solid var(--line);background:#fff}.footer-w
 @media(max-width:760px){.assessment-feature{padding:44px 0}.assessment-feature-grid{grid-template-columns:1fr;gap:26px}.assessment-feature-action{padding:22px}}
 
 /* Signature scripture */
-.footer-scripture{display:flex;align-items:center;justify-content:center;gap:9px;margin:20px auto 0;font-size:14px;font-weight:700;letter-spacing:.04em;color:#25272a}
+.footer-scripture{display:flex;align-items:center;justify-content:flex-end;gap:9px;width:min(100% - 48px,1120px);margin:20px auto 0;font-size:14px;font-weight:700;letter-spacing:.04em;color:#25272a}
 .footer-scripture svg{width:17px;height:23px;color:#a67c16;flex:none}
+
+@media(max-width:520px){.footer-scripture{width:min(100% - 28px,1120px)}}
