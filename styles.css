@@ -10,8 +10,7 @@
 .founder{background:linear-gradient(135deg,#f5f6f7 0%,#fff 100%)}.founder-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:75px;align-items:center}.founder-photo-wrap{position:relative}.founder-photo-wrap:after{content:"";position:absolute;left:24px;bottom:-24px;width:78%;height:78%;border-radius:24px;background:var(--gold);opacity:.18;z-index:0}.founder-photo{position:relative;z-index:1;width:100%;max-width:470px;display:block;border-radius:24px;box-shadow:var(--shadow)}.founder-copy h2{font-size:clamp(38px,4.5vw,58px);line-height:1.02;letter-spacing:-.045em;margin:0 0 20px}.founder-copy>p:not(.eyebrow){max-width:680px}.founder-copy p{color:#565b60}.founder-copy .lead{margin-bottom:20px}.founder-link{display:inline-block;margin-top:10px;color:var(--ink)}
 .result-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}.result-list{border-top:1px solid #dfe1e3}.result-list div{display:flex;gap:20px;padding:21px 0;border-bottom:1px solid #dfe1e3}.result-list b{color:var(--gold);font-size:12px;min-width:30px}.result-list span{font-weight:700}.testimonial-section{background:#fff}.testimonial-heading{margin-bottom:48px}.testimonial-heading>p:last-child{color:#666b70}.testimonial-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}.testimonial-card{background:#f6f7f8;border:1px solid #e5e6e8;border-radius:24px;padding:34px;position:relative;display:flex;flex-direction:column}.testimonial-card.testimonial-featured{background:#111214;color:#fff;border-color:#111214}.testimonial-card.testimonial-wide{background:#fff}.quote-mark{font-size:72px;color:var(--gold);line-height:.65;margin-bottom:14px}.testimonial-card blockquote{font-size:17px;line-height:1.65;margin:0 0 25px;font-weight:500;flex:1}.testimonial-card.testimonial-featured blockquote{font-size:20px;line-height:1.55;font-weight:600}.testimonial-card p{color:#666b70;margin:0;font-size:13px}.testimonial-card.testimonial-featured p{color:#bbb}.testimonial-card strong{color:#111214}.testimonial-card.testimonial-featured strong{color:#fff}.testimonial-wide{grid-column:span 1}.cta{padding:95px 0}.cta-inner{max-width:800px;text-align:center}.cta-inner>p:not(.eyebrow){color:#c6c8ca;font-size:18px}.cta .hero-actions{justify-content:center}
 footer{padding:35px 0;border-top:1px solid var(--line);background:#fff}.footer-wrap{display:flex;justify-content:space-between;align-items:center;gap:30px}.footer-wrap img{width:180px}.footer-wrap p{font-size:11px;color:#777;margin:0;text-align:right}
-@media(max-width:900px){.founder-grid{grid-template-columns:1fr;gap:45px}.founder-photo{max-width:520px}.site-header nav a:not(.nav-cta){display:none}.hero-grid,.program-grid,.founder{background:linear-gradient(135deg,#f5f6f7 0%,#fff 100%)}.founder-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:75px;align-items:center}.founder-photo-wrap{position:relative}.founder-photo-wrap:after{content:"";position:absolute;left:24px;bottom:-24px;width:78%;height:78%;border-radius:24px;background:var(--gold);opacity:.18;z-index:0}.founder-photo{position:relative;z-index:1;width:100%;max-width:470px;display:block;border-radius:24px;box-shadow:var(--shadow)}.founder-copy h2{font-size:clamp(38px,4.5vw,58px);line-height:1.02;letter-spacing:-.045em;margin:0 0 20px}.founder-copy>p:not(.eyebrow){max-width:680px}.founder-copy p{color:#565b60}.founder-copy .lead{margin-bottom:20px}.founder-link{display:inline-block;margin-top:10px;color:var(--ink)}
-.result-grid{grid-template-columns:1fr}.hero{padding-top:27.5px}.hero-card{min-height:390px}.stats,.steps{grid-template-columns:1fr}.testimonial-grid{grid-template-columns:1fr}.testimonial-card{padding:28px}.testimonial-card.testimonial-featured blockquote{font-size:18px}.footer-wrap{flex-direction:column;align-items:flex-start}.footer-wrap p{text-align:left}.card-intro{min-height:0}}
+@media(max-width:900px){.founder-grid{grid-template-columns:1fr;gap:45px}.founder-photo{max-width:520px}.site-header nav a:not(.nav-cta){display:none}.hero-grid,.program-grid{grid-template-columns:minmax(0,1fr)}.result-grid{grid-template-columns:1fr}.hero{padding-top:27.5px}.hero-card{min-height:390px}.stats,.steps{grid-template-columns:1fr}.testimonial-grid{grid-template-columns:1fr}.testimonial-card{padding:28px}.testimonial-card.testimonial-featured blockquote{font-size:18px}.footer-wrap{flex-direction:column;align-items:flex-start}.footer-wrap p{text-align:left}.card-intro{min-height:0}}
 @media(max-width:520px){.container,.narrow{width:min(100% - 28px,1120px)}.brand img{width:330px;max-width:75vw}.nav-wrap{min-height:95px}.hero h1{font-size:45px}.voice-orbit{transform:scale(.82)}.hero-card{min-height:350px;padding:15px}.testimonial blockquote{font-size:20px}.section{padding:75px 0}.program-card{padding:28px}.card-top{align-items:flex-start;flex-direction:column}}
 
 
@@ -109,3 +108,27 @@ footer{padding:35px 0;border-top:1px solid var(--line);background:#fff}.footer-w
 .stat-card h3{font-size:17px;line-height:1.3;margin:0 0 10px;color:var(--ink)}
 .stats .stat-card span{font-size:14px;line-height:1.6}
 @media(prefers-reduced-motion:no-preference){.stats.stat-animate .stat-progress{stroke-dasharray:0 100;transition:stroke-dasharray 1.15s cubic-bezier(.2,.7,.3,1)}.stats.stat-animate.stat-visible .stat-progress{stroke-dasharray:var(--stat-value) 100}}
+
+/* Responsive program and founder layouts */
+@media(max-width:900px){
+  .program-grid,.founder-grid{grid-template-columns:minmax(0,1fr);gap:24px}
+  .program-card,.founder-copy,.founder-photo-wrap{min-width:0}
+  .programs .section-heading{margin-bottom:30px}
+  .program-card .card-intro{min-height:0}
+  .founder-grid{gap:40px}
+  .founder-photo-wrap{width:min(100%,380px);margin:0 auto}
+  .founder-photo{width:100%;height:auto}
+  .founder-photo-wrap:after{left:12px;bottom:-12px}
+}
+@media(max-width:520px){
+  .programs,.founder{padding:52px 0}
+  .program-card{padding:22px;border-radius:20px}
+  .program-card h3{font-size:30px;margin-top:18px}
+  .program-card .card-top{gap:5px}
+  .program-card .text-link,.program-card .download-link{display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+  .founder-photo-wrap{width:min(85%,300px)}
+  .founder-copy h2{font-size:36px}
+  .founder-credentials{padding:18px 16px}
+  .founder-profile-links{flex-direction:column}
+  .founder-profile-links a{display:flex;align-items:center;justify-content:center;min-height:44px;text-align:center;width:100%}
+}
